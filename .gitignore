@@ -32,5 +32,14 @@
 *.app
 
 # Visual studio
+Debug/
 out/
 .vs/
+*.ilk
+*.idb
+*.pdb
+*.user
+*.tlog
+*.recipe
+
+
